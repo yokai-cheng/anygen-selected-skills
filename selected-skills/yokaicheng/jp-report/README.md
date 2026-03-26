@@ -1,6 +1,6 @@
 # jp-report
 
-A [Claude Code](https://claude.ai/code) skill that generates formal Japanese corporate documents (日本企業向け正式報告書) from source material in any language, producing paginated A4 HTML and PDF output.
+A skill that generates formal Japanese corporate documents (日本企業向け正式報告書) from source material in any language, producing paginated A4 HTML and PDF output.
 
 ## Example Output
 
